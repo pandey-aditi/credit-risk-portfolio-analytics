@@ -6,10 +6,6 @@ A Power BI–based credit risk analytics portfolio project focused on understand
 customer risk profiles, portfolio composition, repayment behaviour, and key risk
 indicators.
 
-> **Source note:** This project is an adapted/reworked portfolio version of an
-existing public credit-risk analytics project. Original source attribution is
-retained in `SOURCE_ATTRIBUTION.md`. Any personal contribution should be
-documented in `CONTRIBUTIONS.md`.
 
 ## Business Objective
 
