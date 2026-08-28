@@ -67,27 +67,5 @@ Depending on the available source fields, the report can cover measures such as:
 - Average repayment-related metrics
 - High-risk customer concentration
 
-**Use only the KPI definitions and numerical findings that are actually present
-in the report. Do not invent figures for a resume or interview.**
 
-## Interview Preparation
 
-Before listing this project on a CV, understand:
-
-- the source data and its grain
-- every transformation performed
-- table relationships
-- important DAX measures
-- why each KPI matters
-- the business meaning of the dashboard
-- limitations and possible improvements
-
-## Attribution
-
-See `SOURCE_ATTRIBUTION.md` for the original public source and license/credit
-information.
-
-## Personal Contributions
-
-See `CONTRIBUTIONS.md` and keep it updated with changes actually made by the
-portfolio owner.
